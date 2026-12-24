@@ -1,0 +1,40 @@
+<!doctype html><meta charset=utf-8>
+<style>
+@font-face{font-family:Fr;src:url(f/fr.woff2);font-weight:100 900}
+@font-face{font-family:In;src:url(f/inter.woff2);font-weight:100 900}
+@font-face{font-family:Al;src:url(f/al-ar.woff2);font-weight:100 900;unicode-range:U+0600-06FF,U+FE70-FEFC}
+@font-face{font-family:Al;src:url(f/al-la.woff2);font-weight:100 900;unicode-range:U+0000-024F,U+2010-2030}
+@font-face{font-family:Sh;src:url(f/sh.woff2);font-weight:800}
+*{margin:0;box-sizing:border-box}
+body{background:#141311;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#141311}
+.panel{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.panel.cream{background:radial-gradient(120% 80% at 50% 42%,#f3eee5 0,#e9e2d6 60%,#d5cbbb 100%);color:#1f1e1c}
+.panel.dark{background:radial-gradient(110% 70% at 50% 30%,#2a2019 0,#17130f 55%,#0b0a09 100%);color:#f7f5f4}
+.panel canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.ghost{position:absolute;white-space:nowrap;font-weight:800;opacity:.055;font-size:560px;line-height:1;left:50%;top:330px}
+.head{position:absolute;left:80px;right:80px;top:var(--head);display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:18px;border-bottom:2px solid currentColor;font-size:25px;font-weight:500;opacity:.8}
+.head b{font-weight:700;display:flex;gap:12px;align-items:center;letter-spacing:.14em}
+.head i{font:800 26px Sh;background:#a8794c;color:#f7f5f4;width:40px;height:40px;display:grid;place-items:center;border-radius:4px;letter-spacing:0}
+.txt{position:absolute;left:50px;right:50px;top:var(--txt);text-align:center}
+.l{display:block;white-space:nowrap}
+.w{display:inline-block;will-change:filter}
+.lead{font-weight:300;font-size:66px;line-height:1.35}
+.big{font-weight:800;line-height:1.16}
+.ar .lead{line-height:1.5}.ar .big{line-height:1.4}
+.en{font-family:Fr,In}.ar{font-family:Al}
+.en .big{letter-spacing:-.025em;font-weight:750}
+.br{color:#a06d3d}.dark .br{color:#e0b478}
+.dark .big{text-shadow:0 0 34px rgba(255,240,215,.5)}
+.dark .big .br,.dark .big.br{text-shadow:0 0 44px rgba(224,170,100,.65)}
+.foot{position:absolute;left:0;right:0;text-align:center;top:var(--foot);font-size:23px;opacity:.55;font-weight:400;letter-spacing:.02em}
+.pg #grain{opacity:.1}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;mix-blend-mode:overlay;opacity:.17;pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(90% 75% at 50% 48%,transparent 55%,rgba(10,7,4,.34) 100%);pointer-events:none}
+.end{position:absolute;left:0;right:0;text-align:center}
+.pill{display:inline-block;background:#c2925c;color:#17130f;border-radius:99px;padding:22px 54px 24px;font-weight:700;font-size:42px}
+</style>
+<div id=stage></div>
+<svg width=0 height=0 style="position:absolute"><filter id=mb x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur id=mbg stdDeviation="0 0"/></filter></svg>
+<script type=importmap>{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+<script type=module src=main.js></script>
