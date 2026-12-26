@@ -32,3 +32,15 @@ Tag a local place more people should know about.
 Message us GEM and we'll build the website that gets you seen.
 
 #smallbusinessuk #shoplocal #hiddengem #newcastle #webdesign
+
+
+## 4-voice-note
+POV: you asked a small business for their website.
+
+"It's on Facebook. Just scroll down. Past the dog."
+
+Tag someone who sends voice notes like this.
+
+Message us LINK and we'll build you a website you can actually send people.
+
+#smallbusinessuk #webdesign #smallbusinesshumour #newcastle #pov
